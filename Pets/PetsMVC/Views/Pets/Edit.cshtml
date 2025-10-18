@@ -1,0 +1,62 @@
+@model PetsMVC.Models.PetsViewModel
+@{
+    ViewData["Title"] = "Edit Pet";
+    var photoFilePath = TempData["PhotoFilePath"]?.ToString();
+    if (photoFilePath == "/images/")
+    {
+        photoFilePath = "/images/NoData.jpg";
+    }
+    var dateOfBirth = TempData["DateOfBirth"]?.ToString();
+    var Gender = TempData["Gender"]?.ToString();
+    if (Gender == "" | Gender == null)
+    {
+        Gender = "Unknown";
+    }
+}
+<h1>Edit</h1>
+<h4>@ViewData["Title"]</h4>
+<form enctype="multipart/form-data" method="post" asp-controller="Pets" asp-action="Edit" class="w-75 mx-auto">
+    <div class="mb-3">
+        <label for="Id" class="form-label">Id:</label>
+        <input type="text" class="form-control" id="Id" asp-for="Id" readonly />
+    </div>
+    <div class="mb-3">
+        <label for="PetName" class="form-label">PetName:</label>
+        <input type="text" class="form-control" id="PetName" asp-for="PetName" />
+    </div>
+    <div class="mb-3">
+        <label for="DateOfBirth" class="form-label">Date of Birth:</label>
+        <div class="col-sm-9">
+            <input asp-for="DateOfBirth" type="date" class="form-control" value="@dateOfBirth" />
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="Gender" class="form-label">Gender: @Gender</label><br />
+        <label>If data is incorrect, please select again form the menu:</label>
+        <div class="col-sm-9">
+            <select class="form-select" asp-for="Gender" value="@Gender">
+                <option value="Unknown">Unknown</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="PhotoFileName" class="form-label">Current Photo FileName:</label>
+        <input type="text" class="form-control" id="PhotoFileName" asp-for="PhotoFileName" readonly />
+        <img src="@photoFilePath" width="120" />
+    </div>
+    <div class="mp-3">
+        <label for="Photo" class="form-label">If you want to change photo, please upload again:</label>
+        <input type="file" class="form-control" name="PhotoFile" id="PhotoFileName" />
+    </div>
+    <div class="mb-3">
+        <label>&nbsp;&nbsp;&nbsp;</label>
+        <div class="col-sm-9">
+            <input type="submit" class="btn btn-info mx-auto d-inline" value="Save" />
+            <input type="button" class="btn btn-primary mx-auto d-inline" value="Cancel" action="action"
+                onclick="window.location.href='../'" />
+        </div>
+    </div>
+
+</form>

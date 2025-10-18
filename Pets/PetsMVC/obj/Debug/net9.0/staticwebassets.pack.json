@@ -1,0 +1,345 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\PetsMVC.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PetsMVC.pfosnlobop.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322105019_FxGcnmsWwAA7Lpn.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322105019_FxGcnmsWwAA7Lpn.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322125722_S__3833866_0.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322125722_S__3833866_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322125838_20250322105019_FxGcnmsWwAA7Lpn.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322125838_20250322105019_FxGcnmsWwAA7Lpn.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322125926_S__3833868_0.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322125926_S__3833868_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322130022_S__3833871_0.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322130022_S__3833871_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322140826_WS-50224_WP.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322140826_WS-50224_WP.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322140857_0ba484a147b025c990cf7cfdc8d12887.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322140857_0ba484a147b025c990cf7cfdc8d12887.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322140923_a948fcf4f1f67b1968370eba20a0d2bb.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322140923_a948fcf4f1f67b1968370eba20a0d2bb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322140943_movie-star-poodle-striking-a-pose-royalty-free-image-1676473807.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322140943_movie-star-poodle-striking-a-pose-royalty-free-image-1676473807.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322141001_istockphoto-1387655207-612x612.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322141001_istockphoto-1387655207-612x612.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322141035_e5b98110fcd62d6ebe0e636262170175.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322141035_e5b98110fcd62d6ebe0e636262170175.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\20250322141120_61PMRGz6ktL.jpg",
+      "PackagePath": "staticwebassets\\images\\20250322141120_61PMRGz6ktL.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\S__3833866_0.jpg",
+      "PackagePath": "staticwebassets\\images\\S__3833866_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\S__3833868_0.jpg",
+      "PackagePath": "staticwebassets\\images\\S__3833868_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\images\\S__3833871_0.jpg",
+      "PackagePath": "staticwebassets\\images\\S__3833871_0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\js\\Custom.js",
+      "PackagePath": "staticwebassets\\js\\Custom.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Documents\\6604251_6510089_test1_afternoon\\EXAM\\PetsMVC\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.PetsMVC.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.PetsMVC.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.PetsMVC.props",
+      "PackagePath": "build\\PetsMVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.PetsMVC.props",
+      "PackagePath": "buildMultiTargeting\\PetsMVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.PetsMVC.props",
+      "PackagePath": "buildTransitive\\PetsMVC.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
